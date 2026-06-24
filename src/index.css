@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* 針對 Firefox 瀏覽器的滾動條設定 */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #16a34a transparent;
+}
+
+/* 針對 Chrome, Edge, Safari 瀏覽器的滾動條設定 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #16a34a; /* 與 Tailwind 的 green-600 同色 */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #22c55e; /* 滑鼠懸停時變亮 (green-500) */
+}

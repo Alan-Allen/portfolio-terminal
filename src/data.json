@@ -1,0 +1,145 @@
+{
+  "help": {
+    "title": "HELP MENU",
+    "content": [
+      "  about      - 關於我",
+      "  skills     - 技能",
+      "  projects   - 列出近期開發專案",
+      "  experience - 檢視工作經歷",
+      "  command    - 顯示所有指令",
+      "  clear      - 清除畫面並回到初始狀態"
+    ]
+  },
+  "github": {
+    "title": "GITHUB",
+    "content": [
+      "<a href='https://github.com/Alan-Allen' target='_blank' class='text-blue-400 underline hover:text-blue-300 transition-colors'>https://github.com/Alan-Allen</a>"
+    ]
+  },
+  "about": {
+    "title": "ABOUT ME",
+    "content": [
+      "NAME",
+      "  謝承翰",
+      "",
+      "DESCRIPTION",
+      "  專注於軟體開發、深度學習與互動式遊戲程式設計。",
+      "  喜歡挑戰邏輯問題，熱衷於打造乾淨的程式碼架構。",
+      "  熟悉領域涵蓋：Python, Godot (GDScript), SQL, Linux"
+    ]
+  },
+  "skills": {
+    "title": "SKILLS & TECHNOLOGIES",
+    "content": [
+      "[ 開發環境與其他工具 ]",
+      "--------------------------------------------------",
+      "  > Linux 環境操作",
+      "  > Docker 容器化技術",
+      "  > Postman API 測試與部署",
+      "",
+      "[ 程式語言與資料庫 ]",
+      "--------------------------------------------------",
+      "  > Python (物件導向設計、裝飾器應用)",
+      "  > SQL / PostgreSQL (子查詢、CTE 應用)",
+      "  > GDScript",
+      "",
+      "[ 人工智慧與資料科學 ]",
+      "--------------------------------------------------",
+      "  > Machine Learning / Deep Learning",
+      "  > CNN 架構 (ResNet, DenseNet 影像分類與遷移學習)",
+      "",
+      "[ 遊戲開發與多媒體 ]",
+      "--------------------------------------------------",
+      "  > Godot Engine (2D 實體引擎、TileMaps 整合)",
+      "  > Aseprite (像素與幾何角色動畫設計)"
+    ]
+  },
+  "projects": {
+    "title": "PROJECTS",
+    "content": [
+      "[1] 考勤管理系統",
+      "    使用技術：Docker, React (Vite), Node.js (Express), PostgreSQL",
+      "    簡介：基於 React (Vite) + Node.js (Express) + PostgreSQL 開發的輕量化考勤管理系統，並透過 Docker Compose 實作全容器化部署。",
+      "    連結：<a href='https://github.com/Alan-Allen/absencheck-ams' target='_blank' class='text-blue-400 underline hover:text-blue-300 transition-colors'>https://github.com/Alan-Allen/absencheck-ams</a>",
+      "",
+      "[2] 影像分類神經網路",
+      "    使用技術：Python, Machine Learning",
+      "    簡介：使用 ResNet 與 DenseNet 進行遷移學習，針對影像資料集進行高準確率識別。",
+      "    連結：<a href='https://github.com/Alan-Allen/Bread_Classifier' target='_blank' class='text-blue-400 underline hover:text-blue-300 transition-colors'>https://github.com/Alan-Allen/Bread_Classifier</a>",
+      "",
+      "[3] 2D 平台解謎遊戲",
+      "    使用技術：Godot, GDScript, Aseprite",
+      "    簡介：設計顛覆常理的物理互動與關卡陷阱，整合自製像素幾何角色動畫。"
+    ]
+  },
+  "experience": {
+    "title": "EXPERIENCE",
+    "content": [
+      "[ EDUCATION ]",
+      "--------------------------------------------------",
+      " 國立高雄科技大學",
+      "   > 智慧商務系 | 學士",
+      "   > 2025 - Present",
+      "",
+      " 臺北市立內湖高級工業職業學校",
+      "   > 資訊科",
+      "   > 2022 - 2025",
+      "",
+      "[ EXPERIENCE & ACTIVITIES ]",
+      "--------------------------------------------------",
+      " 國立高雄科技大學學生會",
+      "   > 單位：學生會行政中心",
+      "   > 職位：資訊組員",
+      "   > 期間：2025 - Present",
+      "   > 內容：協助校園自治事務推動，培養跨部門溝通與團隊協作能力。",
+      "",
+      " 獨立遊戲開發者",
+      "   > 技術：Unity & C#",
+      "   > 期間：2025 - Present",
+      "   > 內容：專注於2D遊戲開發，源自純粹熱愛。",
+      "",
+      " 國立高雄科技大學學生會",
+      "   > 單位：學生會行政中心",
+      "   > 職位：實習幹部",
+      "   > 期間：2025/09 - 2025/02",
+      "",
+      " 圖書館",
+      "   > 職位：圖書館工讀助理"
+    ]
+  },
+  "contact": {
+    "title": "CONTACT & LINKS",
+    "content": [
+      "[ 聯絡資訊與外部連結 ]",
+      "--------------------------------------------------",
+      " 您可以透過以下管道觀看專案原始碼或與我聯繫：",
+      "",
+      "  > GitHub:   <a href='https://github.com/Alan-Allen' target='_blank' class='text-blue-400 underline hover:text-blue-300 transition-colors'>https://github.com/Alan-Allen</a>",
+      "  > Email:    <a href='mailto:C114156109@nkust.edu.tw' class='text-blue-400 underline hover:text-blue-300 transition-colors'>C114156109@nkust.edu.tw</a>"
+    ]
+  },
+  "command": {
+    "title": "ALL COMMAND",
+    "content": [
+      "[ 英文指令 ]",
+      "--------------------------------------------------",
+      "  help       - 顯示幫助與可用指令選單",
+      "  about      - 顯示關於我與核心技術簡介",
+      "  skills     - 列出熟悉的程式語言與專業技術",
+      "  projects   - 檢視近期開發的專案與作品",
+      "  experience - 檢視學歷與工作實習經歷",
+      "  contact    - 顯示聯絡資訊與外部連結",
+      "  clear      - 清空終端機畫面並回到初始狀態",
+      "",
+      "[ 中文指令 ]",
+      "--------------------------------------------------",
+      "  幫助                   - 等同 help",
+      "  關於, 關於我, 自我介紹  - 等同 about",
+      "  技能, 專長, 技術       - 等同 skills",
+      "  專案, 作品, 專題       - 等同 projects",
+      "  經歷, 學歷, 履歷       - 等同 experience",
+      "  聯絡, 聯絡我, 連結     - 等同 contact",
+      "  清除, 清空             - 等同 clear"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+.yservices:
+  web-prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    restart: always
+    container_name: portfolio-apache
